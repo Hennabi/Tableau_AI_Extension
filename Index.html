@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>AI Insight Extension</title>
+    
+    <!-- 1. IMPORTING TABLEAU'S BRAIN -->
+    <script src="https://cdn.jsdelivr.net/gh/tableau/extensions-api/lib/tableau.extensions.1.latest.js"></script>
+    
+    <!-- 2. IMPORTING YOUR BRAIN -->
+    <script src="app.js"></script>
+
+    <!-- 3. THE MAKEUP (CSS) -->
+    <style>
+      body { font-family: Arial, sans-serif; padding: 20px; text-align: center;}
+      button { padding: 10px 20px; background-color: #2b579a; color: white; border: none; cursor: pointer; font-size: 16px;}
+      #resultText { margin-top: 20px; font-weight: bold; color: #333; }
+    </style>
+
+  </head>
+  
+  <!-- 4. THE BODY (What the user sees) -->
+  <body>
+    <h3>AI Data Reader</h3>
+    <p>Click below to read data from the dashboard.</p>
+    
+    <button id="readDataBtn">Read Dashboard Data</button>
+    
+    <p id="resultText">Waiting for data...</p>
+  </body>
+
+</html>
